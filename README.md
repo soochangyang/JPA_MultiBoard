@@ -5,7 +5,7 @@ A test-driven mini project for a multi-board API built using Spring Boot and JPA
 ## 🛠 Tech Stack
 - **Framework:** Spring Boot
 - **Data Access:** Spring Data JPA(with Auditing), Querydsl
-- **Security & Auth:** Spring Security, JWT (jjwt)
+- **Security & Auth:** Spring Security, JWT (jwt)
 - **Database & Cache:** H2 Database, Redis (Token Management)
 - **Development Methodology:** TDD (Test-Driven Development)
 
